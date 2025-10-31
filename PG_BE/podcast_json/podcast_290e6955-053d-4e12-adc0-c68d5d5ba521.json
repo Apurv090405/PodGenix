@@ -1,0 +1,165 @@
+{
+  "segments": [
+    {
+      "type": "intro",
+      "overview": "India's AI Landscape",
+      "description": "Welcome to 'Future Forward' where we explore AI's burgeoning role, its impact on India, and what the future holds for this transformative technology.",
+      "word_count": 300,
+      "script": "Speaker1: Hello and welcome to 'Future Forward,' the podcast dedicated to exploring the cutting edge of technology and its profound influence on our world. I'm your host, Dr. Anjali Sharma, and as a female researcher passionate about innovation, I'm thrilled to guide you through today's fascinating discussion. In this introductory segment, we're setting our sights on a nation rapidly becoming a global powerhouse in the tech arena: India. Specifically, we'll be delving deep into 'India's AI Landscape.' Artificial Intelligence isn't just a buzzword anymore; it's a transformative force reshaping industries, economies, and daily lives across the globe, and India is right at the forefront of this revolution. We'll unpack AI's burgeoning role in India, from its bustling tech hubs in Bangalore and Hyderabad to its burgeoning startup ecosystem. How is AI impacting sectors like healthcare, agriculture, education, and finance in this diverse and dynamic country? We'll explore the innovative solutions being developed locally, the challenges being overcome, and the unique opportunities AI presents for a nation of 1.4 billion people. But it's not just about the present. We'll also cast our gaze forward, examining what the future holds for this transformative technology in India. What are the policy frameworks being put in place? How is the talent pool being cultivated? What ethical considerations are coming to the fore as AI integration deepens? And what does India's leadership in AI mean for the global technological landscape? Join me as we embark on this insightful journey. Throughout this episode, we'll uncover the stories, the innovations, and the brilliant minds driving India's AI narrative. Get ready to understand not just what AI is doing in India, but what India is doing for AI. Stay with us on 'Future Forward' as we explore the incredible potential and the intricate realities of India's evolving AI landscape.",
+      "script_word_count": 396,
+      "warning": "",
+      "key_points": [
+        "Covered India's AI Landscape",
+        "Discussed Welcome to 'Future Forward' where we explore AI's ...",
+        "Segment type: intro"
+      ],
+      "summary": "Intro segment about India's AI Landscape: Welcome to 'Future Forward' where we explore AI's burgeoning role, its impact on India, and what the future holds for this transformative technology.",
+      "context_flow": "1. Intro: India's AI Landscape - Welcome to 'Future Forward' where we explore AI's burgeoning role, its impact on India, and what the future holds for this transformative technology.\n2. Main: AI's Impact on India - Discussing recent AI developments in India, focusing on innovation, government initiatives, and the economic and social implications across sectors.\n3. Qa: Listener Questions on AI - Addressing common questions about AI's ethical concerns, job displacement, future potential, and how individuals can adapt to this evolving landscape.\n4. Outro: Embracing AI's Future - Concluding our discussion on AI in India, reflecting on its vast potential and the importance of responsible development and inclusive growth.",
+      "speaker_segments": [
+        {
+          "speaker": "Speaker1",
+          "text": "Hello and welcome to 'Future Forward,' the podcast dedicated to exploring the cutting edge of technology and its profound influence on our world. I'm your host, Dr. Anjali Sharma, and as a female researcher passionate about innovation, I'm thrilled to guide you through today's fascinating discussion. In this introductory segment, we're setting our sights on a nation rapidly becoming a global powerhouse in the tech arena: India. Specifically, we'll be delving deep into 'India's AI Landscape.' Artificial Intelligence isn't just a buzzword anymore; it's a transformative force reshaping industries, economies, and daily lives across the globe, and India is right at the forefront of this revolution. We'll unpack AI's burgeoning role in India, from its bustling tech hubs in Bangalore and Hyderabad to its burgeoning startup ecosystem. How is AI impacting sectors like healthcare, agriculture, education, and finance in this diverse and dynamic country? We'll explore the innovative solutions being developed locally, the challenges being overcome, and the unique opportunities AI presents for a nation of 1.4 billion people. But it's not just about the present. We'll also cast our gaze forward, examining what the future holds for this transformative technology in India. What are the policy frameworks being put in place? How is the talent pool being cultivated? What ethical considerations are coming to the fore as AI integration deepens? And what does India's leadership in AI mean for the global technological landscape? Join me as we embark on this insightful journey. Throughout this episode, we'll uncover the stories, the innovations, and the brilliant minds driving India's AI narrative. Get ready to understand not just what AI is doing in India, but what India is doing for AI. Stay with us on 'Future Forward' as we explore the incredible potential and the intricate realities of India's evolving AI landscape.",
+          "segment_index": 0,
+          "speaker_index": 0
+        }
+      ],
+      "speakers_in_segment": [
+        "Speaker1"
+      ],
+      "total_speaker_segments": 1
+    },
+    {
+      "type": "main",
+      "overview": "AI's Impact on India",
+      "description": "Discussing recent AI developments in India, focusing on innovation, government initiatives, and the economic and social implications across sectors.",
+      "word_count": 200,
+      "script": "Speaker1: As we discussed in the introduction to 'Future Forward,' India's AI landscape is buzzing with activity, and now we're diving deeper into AI's profound impact on the nation. Continuing our exploration, it's clear that recent AI developments are truly transformative. We're witnessing incredible innovation, from burgeoning startups leveraging AI for hyperlocal solutions to established tech giants pushing boundaries in natural language processing and computer vision, tailored for India's diverse languages and unique demographic challenges. This surge in ingenuity is reshaping industries.\n\nThe government's proactive role has been absolutely pivotal. Initiatives like the National AI Strategy, alongside various policy frameworks and significant investment in research hubs, are actively fostering an environment conducive to robust AI growth. This encourages both fundamental research and practical application across industries. As a woman deeply invested in technology's societal implications, I find it particularly inspiring to see how these advancements are poised to reshape India's economic fabric. We're looking at significant job creation, enhanced productivity across vital sectors, and a profound digital transformation touching millions.\n\nBeyond economics, the social implications are immense. AI is already being deployed in groundbreaking ways: in healthcare for diagnostics, in education for adaptive learning, and in public services for greater efficiency and accessibility. This isn't just about technological progress; it's about fostering equitable development, ensuring AI serves all segments of society, and addressing India's unique, complex challenges. The journey ahead is complex, but the potential for widespread positive change is truly exhilarating.",
+      "script_word_count": 241,
+      "warning": "",
+      "key_points": [
+        "Covered AI's Impact on India",
+        "Discussed Discussing recent AI developments in India, focusi...",
+        "Segment type: main"
+      ],
+      "summary": "Main segment about AI's Impact on India: Discussing recent AI developments in India, focusing on innovation, government initiatives, and the economic and social implications across sectors.",
+      "context_flow": "1. Intro: India's AI Landscape - Welcome to 'Future Forward' where we explore AI's burgeoning role, its impact on India, and what the future holds for this transformative technology.\n2. Main: AI's Impact on India - Discussing recent AI developments in India, focusing on innovation, government initiatives, and the economic and social implications across sectors.\n3. Qa: Listener Questions on AI - Addressing common questions about AI's ethical concerns, job displacement, future potential, and how individuals can adapt to this evolving landscape.\n4. Outro: Embracing AI's Future - Concluding our discussion on AI in India, reflecting on its vast potential and the importance of responsible development and inclusive growth.",
+      "speaker_segments": [
+        {
+          "speaker": "Speaker1",
+          "text": "As we discussed in the introduction to 'Future Forward,' India's AI landscape is buzzing with activity, and now we're diving deeper into AI's profound impact on the nation. Continuing our exploration, it's clear that recent AI developments are truly transformative. We're witnessing incredible innovation, from burgeoning startups leveraging AI for hyperlocal solutions to established tech giants pushing boundaries in natural language processing and computer vision, tailored for India's diverse languages and unique demographic challenges. This surge in ingenuity is reshaping industries. The government's proactive role has been absolutely pivotal. Initiatives like the National AI Strategy, alongside various policy frameworks and significant investment in research hubs, are actively fostering an environment conducive to robust AI growth. This encourages both fundamental research and practical application across industries. As a woman deeply invested in technology's societal implications, I find it particularly inspiring to see how these advancements are poised to reshape India's economic fabric. We're looking at significant job creation, enhanced productivity across vital sectors, and a profound digital transformation touching millions. Beyond economics, the social implications are immense. AI is already being deployed in groundbreaking ways: in healthcare for diagnostics, in education for adaptive learning, and in public services for greater efficiency and accessibility. This isn't just about technological progress; it's about fostering equitable development, ensuring AI serves all segments of society, and addressing India's unique, complex challenges. The journey ahead is complex, but the potential for widespread positive change is truly exhilarating.",
+          "segment_index": 1,
+          "speaker_index": 0
+        }
+      ],
+      "speakers_in_segment": [
+        "Speaker1"
+      ],
+      "total_speaker_segments": 1
+    },
+    {
+      "type": "qa",
+      "overview": "Listener Questions on AI",
+      "description": "Addressing common questions about AI's ethical concerns, job displacement, future potential, and how individuals can adapt to this evolving landscape.",
+      "word_count": 600,
+      "script": "Speaker1: Alright, and now it's time for a segment I always look forward to: your questions! We've had a fantastic discussion so far on 'Future Forward,' particularly around India's AI landscape and how it's evolving. My inbox has been overflowing with insightful queries, and as your female host, I'm thrilled to tackle some of the most pressing ones that align with our conversation today.\n\nSpeaker1: Our first question comes from Priya in Bengaluru, who asks: 'Given the rapid advancements in AI, especially in India, what are the primary ethical concerns we should be focusing on, and how can we ensure AI development remains responsible?' That's a crucial question, Priya, and it really builds on some of the foundational ideas we touched upon earlier regarding responsible innovation. As we explored in previous segments, the ethical considerations surrounding AI are multifaceted. From my female perspective, one of the biggest concerns is algorithmic bias. If the data used to train AI models reflects existing societal biases – whether that's gender, caste, or socio-economic status, which is particularly relevant in India – then the AI will perpetuate and even amplify those biases. This can lead to unfair outcomes in areas like job applications, loan approvals, or even criminal justice. Beyond bias, there's the issue of privacy, especially with the vast amounts of data being collected and processed. Transparency and accountability are also key; understanding how an AI makes decisions is vital, especially when those decisions have significant human impact. Ensuring responsible AI development means embedding ethics from the design stage, fostering diverse development teams, and having robust regulatory frameworks. Drawing from our earlier discussion on India's unique challenges, it's about making sure these technologies serve all segments of society equitably and do not exacerbate existing inequalities.\n\nSpeaker1: Next up, we have a question from Rohan in Pune: 'With AI's growing impact on India, how realistic is the fear of widespread job displacement, and what sectors do you see being most affected or, conversely, creating new opportunities?' Rohan, that's a fear many people share, and it's something we've certainly touched upon when discussing AI's impact on India's economy. While it's true that some routine, repetitive tasks will be automated, leading to displacement in certain areas, the narrative isn't purely negative. Based on what we've covered, AI often augments human capabilities rather than completely replacing them. For example, in manufacturing or customer service, AI can handle the mundane, freeing up human workers for more complex problem-solving, creative tasks, or interpersonal interactions. Sectors like data entry, basic clerical work, and some forms of manufacturing are more susceptible to automation. However, this also creates new jobs in AI development, maintenance, ethics, and data analysis. We're seeing a surge in demand for prompt engineers, AI trainers, and specialists in human-AI collaboration. The key, as I see it from my perspective as someone observing these trends, is not just fearing displacement but focusing on reskilling and upskilling the workforce. India has a massive young population, and investing in education that focuses on critical thinking, creativity, and digital literacy is paramount to adapting to this evolving landscape. It's about evolving our skills as the technology evolves.\n\nSpeaker1: Let's move to a question from Anjali in Hyderabad: 'Beyond the current discussions, what do you envision as AI's greatest future potential for India, and what's the single most important thing individuals can do to adapt to this future?' Anjali, that's a wonderful question to round out our Q&A. When we discussed recent AI developments in India, we saw glimpses of its transformative power. From my female perspective, AI's greatest potential for India lies in its ability to address some of our most persistent societal challenges at scale. Imagine AI assisting in personalized education, making quality learning accessible even in remote villages, or revolutionizing healthcare diagnostics, allowing early detection of diseases in underserved communities. Agricultural productivity could see a massive boost through AI-driven precision farming, optimizing yields and conserving resources. It's about leveraging AI to bridge gaps and accelerate development in ways traditional methods simply can't. As we explored in previous segments, the sheer scale of India means AI has an immense canvas to make a profound difference. As for what individuals can do to adapt, I'd say the single most important thing is to cultivate a mindset of continuous learning and adaptability. Don't just consume technology; understand its fundamentals. Develop 'human' skills that AI struggles with – creativity, emotional intelligence, critical thinking, and complex problem-solving. Embrace lifelong learning, stay curious, and be open to new ways of working alongside intelligent machines. The future isn't about humans versus AI; it's about humans *with* AI, and those who learn to collaborate effectively will thrive in this evolving landscape.\n\nSpeaker1: What a fantastic set of questions, and thank you all for sending them in. It's clear that the future of AI, especially here in India, is a topic that resonates deeply with many of you. We've covered a lot today, from the ethical considerations to job shifts and the incredible potential AI holds. Keep those questions coming for future segments on 'Future Forward'!",
+      "script_word_count": 728,
+      "warning": "",
+      "key_points": [
+        "Covered Listener Questions on AI",
+        "Discussed Addressing common questions about AI's ethical con...",
+        "Segment type: qa"
+      ],
+      "summary": "Qa segment about Listener Questions on AI: Addressing common questions about AI's ethical concerns, job displacement, future potential, and how individuals can adapt to this evolving landscape.",
+      "context_flow": "1. Intro: India's AI Landscape - Welcome to 'Future Forward' where we explore AI's burgeoning role, its impact on India, and what the future holds for this transformative technology.\n2. Main: AI's Impact on India - Discussing recent AI developments in India, focusing on innovation, government initiatives, and the economic and social implications across sectors.\n3. Qa: Listener Questions on AI - Addressing common questions about AI's ethical concerns, job displacement, future potential, and how individuals can adapt to this evolving landscape.\n4. Outro: Embracing AI's Future - Concluding our discussion on AI in India, reflecting on its vast potential and the importance of responsible development and inclusive growth.",
+      "speaker_segments": [
+        {
+          "speaker": "Speaker1",
+          "text": "Alright, and now it's time for a segment I always look forward to: your questions! We've had a fantastic discussion so far on 'Future Forward,' particularly around India's AI landscape and how it's evolving. My inbox has been overflowing with insightful queries, and as your female host, I'm thrilled to tackle some of the most pressing ones that align with our conversation today.",
+          "segment_index": 2,
+          "speaker_index": 0
+        },
+        {
+          "speaker": "Speaker1",
+          "text": "Our first question comes from Priya in Bengaluru, who asks: 'Given the rapid advancements in AI, especially in India, what are the primary ethical concerns we should be focusing on, and how can we ensure AI development remains responsible?' That's a crucial question, Priya, and it really builds on some of the foundational ideas we touched upon earlier regarding responsible innovation. As we explored in previous segments, the ethical considerations surrounding AI are multifaceted. From my female perspective, one of the biggest concerns is algorithmic bias. If the data used to train AI models reflects existing societal biases  whether that's gender, caste, or socio-economic status, which is particularly relevant in India  then the AI will perpetuate and even amplify those biases. This can lead to unfair outcomes in areas like job applications, loan approvals, or even criminal justice. Beyond bias, there's the issue of privacy, especially with the vast amounts of data being collected and processed. Transparency and accountability are also key; understanding how an AI makes decisions is vital, especially when those decisions have significant human impact. Ensuring responsible AI development means embedding ethics from the design stage, fostering diverse development teams, and having robust regulatory frameworks. Drawing from our earlier discussion on India's unique challenges, it's about making sure these technologies serve all segments of society equitably and do not exacerbate existing inequalities.",
+          "segment_index": 2,
+          "speaker_index": 1
+        },
+        {
+          "speaker": "Speaker1",
+          "text": "Next up, we have a question from Rohan in Pune: 'With AI's growing impact on India, how realistic is the fear of widespread job displacement, and what sectors do you see being most affected or, conversely, creating new opportunities?' Rohan, that's a fear many people share, and it's something we've certainly touched upon when discussing AI's impact on India's economy. While it's true that some routine, repetitive tasks will be automated, leading to displacement in certain areas, the narrative isn't purely negative. Based on what we've covered, AI often augments human capabilities rather than completely replacing them. For example, in manufacturing or customer service, AI can handle the mundane, freeing up human workers for more complex problem-solving, creative tasks, or interpersonal interactions. Sectors like data entry, basic clerical work, and some forms of manufacturing are more susceptible to automation. However, this also creates new jobs in AI development, maintenance, ethics, and data analysis. We're seeing a surge in demand for prompt engineers, AI trainers, and specialists in human-AI collaboration. The key, as I see it from my perspective as someone observing these trends, is not just fearing displacement but focusing on reskilling and upskilling the workforce. India has a massive young population, and investing in education that focuses on critical thinking, creativity, and digital literacy is paramount to adapting to this evolving landscape. It's about evolving our skills as the technology evolves.",
+          "segment_index": 2,
+          "speaker_index": 2
+        },
+        {
+          "speaker": "Speaker1",
+          "text": "Let's move to a question from Anjali in Hyderabad: 'Beyond the current discussions, what do you envision as AI's greatest future potential for India, and what's the single most important thing individuals can do to adapt to this future?' Anjali, that's a wonderful question to round out our Q&A. When we discussed recent AI developments in India, we saw glimpses of its transformative power. From my female perspective, AI's greatest potential for India lies in its ability to address some of our most persistent societal challenges at scale. Imagine AI assisting in personalized education, making quality learning accessible even in remote villages, or revolutionizing healthcare diagnostics, allowing early detection of diseases in underserved communities. Agricultural productivity could see a massive boost through AI-driven precision farming, optimizing yields and conserving resources. It's about leveraging AI to bridge gaps and accelerate development in ways traditional methods simply can't. As we explored in previous segments, the sheer scale of India means AI has an immense canvas to make a profound difference. As for what individuals can do to adapt, I'd say the single most important thing is to cultivate a mindset of continuous learning and adaptability. Don't just consume technology; understand its fundamentals. Develop 'human' skills that AI struggles with  creativity, emotional intelligence, critical thinking, and complex problem-solving. Embrace lifelong learning, stay curious, and be open to new ways of working alongside intelligent machines. The future isn't about humans versus AI; it's about humans *with* AI, and those who learn to collaborate effectively will thrive in this evolving landscape.",
+          "segment_index": 2,
+          "speaker_index": 3
+        },
+        {
+          "speaker": "Speaker1",
+          "text": "What a fantastic set of questions, and thank you all for sending them in. It's clear that the future of AI, especially here in India, is a topic that resonates deeply with many of you. We've covered a lot today, from the ethical considerations to job shifts and the incredible potential AI holds. Keep those questions coming for future segments on 'Future Forward'!",
+          "segment_index": 2,
+          "speaker_index": 4
+        }
+      ],
+      "speakers_in_segment": [
+        "Speaker1"
+      ],
+      "total_speaker_segments": 5
+    },
+    {
+      "type": "outro",
+      "overview": "Embracing AI's Future",
+      "description": "Concluding our discussion on AI in India, reflecting on its vast potential and the importance of responsible development and inclusive growth.",
+      "word_count": 300,
+      "script": "Speaker1: As your male host, I want to thank you for joining us on this insightful journey into the world of Artificial Intelligence in India. What a truly fascinating and deeply thought-provoking discussion it has been! Throughout our conversation today, we kicked things off by diving deep into India's burgeoning AI landscape, meticulously setting the stage for understanding its incredible potential and inherent challenges ahead. We welcomed you to 'Future Forward,' our dedicated space for exploring AI's profound transformative power, right here in the very heart of innovation.\n\nAs we've explored together, we then moved into the main segment, focusing intently on AI's multifaceted impact across India. We discussed recent groundbreaking AI developments, highlighting precisely how these technologies are reshaping various critical sectors, from healthcare and education to agriculture and urban planning. It's clear that AI isn't merely a technological buzzword; it's a tangible, dynamic force driving immense progress and efficiency across the length and breadth of the country.\n\nAnd, of course, from our comprehensive discussion, we truly appreciated the spirited engagement during our listener Q&A segment. Your insightful questions underscored the public's keen interest, and sometimes, understandable concerns, about AI's evolving role in our daily lives and its future trajectory. Addressing those queries allowed us to delve into some of the more nuanced aspects of AI adoption and its profound societal implications, reinforcing the critical importance of transparency, ethical guidelines, and continuous public education.\n\nAs we conclude this episode, 'Embracing AI's Future,' it’s abundantly clear that India stands at a pivotal moment in its technological journey. The vast potential of AI to drive sustainable economic growth, solve complex societal problems, and significantly enhance human capabilities is truly undeniable. However, this immense potential comes with a profound responsibility. It is paramount that we collectively prioritize ethical considerations, ensure responsible development practices, and champion truly inclusive growth, making absolutely certain the benefits of AI are shared equitably by all, leaving no one behind. The future of AI in India is not just bright; it is a collaborative endeavor that demands our collective wisdom, foresight, and unwavering commitment. Thank you for tuning into 'Future Forward.' Your engagement makes these truly vital discussions possible.",
+      "script_word_count": 360,
+      "warning": "",
+      "key_points": [
+        "Covered Embracing AI's Future",
+        "Discussed Concluding our discussion on AI in India, reflecti...",
+        "Segment type: outro"
+      ],
+      "summary": "Outro segment about Embracing AI's Future: Concluding our discussion on AI in India, reflecting on its vast potential and the importance of responsible development and inclusive growth.",
+      "context_flow": "1. Intro: India's AI Landscape - Welcome to 'Future Forward' where we explore AI's burgeoning role, its impact on India, and what the future holds for this transformative technology.\n2. Main: AI's Impact on India - Discussing recent AI developments in India, focusing on innovation, government initiatives, and the economic and social implications across sectors.\n3. Qa: Listener Questions on AI - Addressing common questions about AI's ethical concerns, job displacement, future potential, and how individuals can adapt to this evolving landscape.\n4. Outro: Embracing AI's Future - Concluding our discussion on AI in India, reflecting on its vast potential and the importance of responsible development and inclusive growth.",
+      "speaker_segments": [
+        {
+          "speaker": "Speaker1",
+          "text": "As your male host, I want to thank you for joining us on this insightful journey into the world of Artificial Intelligence in India. What a truly fascinating and deeply thought-provoking discussion it has been! Throughout our conversation today, we kicked things off by diving deep into India's burgeoning AI landscape, meticulously setting the stage for understanding its incredible potential and inherent challenges ahead. We welcomed you to 'Future Forward,' our dedicated space for exploring AI's profound transformative power, right here in the very heart of innovation. As we've explored together, we then moved into the main segment, focusing intently on AI's multifaceted impact across India. We discussed recent groundbreaking AI developments, highlighting precisely how these technologies are reshaping various critical sectors, from healthcare and education to agriculture and urban planning. It's clear that AI isn't merely a technological buzzword; it's a tangible, dynamic force driving immense progress and efficiency across the length and breadth of the country. And, of course, from our comprehensive discussion, we truly appreciated the spirited engagement during our listener Q&A segment. Your insightful questions underscored the public's keen interest, and sometimes, understandable concerns, about AI's evolving role in our daily lives and its future trajectory. Addressing those queries allowed us to delve into some of the more nuanced aspects of AI adoption and its profound societal implications, reinforcing the critical importance of transparency, ethical guidelines, and continuous public education. As we conclude this episode, 'Embracing AI's Future,' its abundantly clear that India stands at a pivotal moment in its technological journey. The vast potential of AI to drive sustainable economic growth, solve complex societal problems, and significantly enhance human capabilities is truly undeniable. However, this immense potential comes with a profound responsibility. It is paramount that we collectively prioritize ethical considerations, ensure responsible development practices, and champion truly inclusive growth, making absolutely certain the benefits of AI are shared equitably by all, leaving no one behind. The future of AI in India is not just bright; it is a collaborative endeavor that demands our collective wisdom, foresight, and unwavering commitment. Thank you for tuning into 'Future Forward.' Your engagement makes these truly vital discussions possible.",
+          "segment_index": 3,
+          "speaker_index": 0
+        }
+      ],
+      "speakers_in_segment": [
+        "Speaker1"
+      ],
+      "total_speaker_segments": 1
+    },
+    {
+      "type": "speaker_info",
+      "speaker_statistics": {
+        "total_speakers": 1,
+        "speakers": [
+          "Speaker1"
+        ],
+        "speaker_word_counts": {
+          "Speaker1": 1740
+        },
+        "speaker_segment_counts": {
+          "Speaker1": 8
+        },
+        "total_segments": 4
+      }
+    }
+  ],
+  "duration_minutes": 5,
+  "meta": {
+    "topic": "AI",
+    "description": "AI",
+    "location": "India",
+    "num_speakers": 1,
+    "speaker_voices": null,
+    "tone": "neutral"
+  }
+}

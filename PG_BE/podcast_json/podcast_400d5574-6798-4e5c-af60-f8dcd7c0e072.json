@@ -1,0 +1,165 @@
+{
+  "segments": [
+    {
+      "type": "intro",
+      "overview": "India's AI Landscape",
+      "description": "Welcome to 'AI Unlocked,' where we dive into the fascinating world of Artificial Intelligence, especially its burgeoning impact and growth within India. We'll explore recent developments, policy shifts, and the unique challenges and opportunities AI presents in the Indian context.",
+      "word_count": 300,
+      "script": "Speaker1: Hello and a warm welcome to AI Unlocked! I'm Maya Sharma, your host, and I'm absolutely thrilled you've tuned in. Today, we're turning our spotlight squarely on India – a nation rapidly emerging as a global powerhouse in the Artificial Intelligence domain. It's a landscape teeming with innovation, unique challenges, and unparalleled opportunities.\n\nIn this introductory segment, we're going to set the stage for our deep dive into India's AI journey. We'll acknowledge the sheer scale and speed of AI adoption and development across the country, highlighting some of the most exciting recent developments. Think breakthroughs in localized language processing, advancements in AI for social good, and the vibrant startup ecosystem that’s continuously pushing boundaries.\n\nIt's not just about the technology itself; it's also about the environment. We'll touch upon the crucial role of policy shifts and governmental initiatives, exploring how India is crafting a regulatory framework that aims to foster innovation while ensuring ethical deployment and data security. This balance is key to sustainable growth.\n\nOf course, no journey is without its obstacles. We’ll also consider the unique challenges India faces, such as digital literacy gaps and infrastructure disparities. Yet, these challenges often spark the most ingenious solutions, leading to immense opportunities in sectors like healthcare, agriculture, education, and financial inclusion.\n\nSo, whether you're a seasoned AI professional, a student, a policymaker, or simply curious about how technology is shaping the future of one of the world's largest democracies, this segment is for you. Join me as we begin to unlock the incredible potential and intricate dynamics of India's AI landscape. Let's dive in!",
+      "script_word_count": 382,
+      "warning": "",
+      "key_points": [
+        "Covered India's AI Landscape",
+        "Discussed Welcome to 'AI Unlocked,' where we dive into the f...",
+        "Segment type: intro"
+      ],
+      "summary": "Intro segment about India's AI Landscape: Welcome to 'AI Unlocked,' where we dive into the fascinating world of Artificial Intelligence, especially its burgeoning impact and growth within India. We'll explore recent developments, policy shifts, and the unique challenges and opportunities AI presents in the Indian context.",
+      "context_flow": "1. Intro: India's AI Landscape - Welcome to 'AI Unlocked,' where we dive into the fascinating world of Artificial Intelligence, especially its burgeoning impact and growth within India. We'll explore recent developments, policy shifts, and the unique challenges and opportunities AI presents in the Indian context.\n2. Main: AI's Impact on India - This segment explores the transformative power of AI across various sectors in India, from healthcare to education and finance, highlighting how it's driving innovation and economic growth.\n3. Qa: Listener Questions on AI - Addressing listener queries about AI in India, covering topics like job displacement, ethical concerns, data privacy, and the future of AI education and entrepreneurship in the country.\n4. Outro: Future of AI in India - Concluding 'AI Unlocked' with a summary of India's AI trajectory, emphasizing the nation's potential to become a global AI leader and the critical steps needed to ensure inclusive and ethical AI development.",
+      "speaker_segments": [
+        {
+          "speaker": "Speaker1",
+          "text": "Hello and a warm welcome to AI Unlocked! I'm Maya Sharma, your host, and I'm absolutely thrilled you've tuned in. Today, we're turning our spotlight squarely on India  a nation rapidly emerging as a global powerhouse in the Artificial Intelligence domain. It's a landscape teeming with innovation, unique challenges, and unparalleled opportunities. In this introductory segment, we're going to set the stage for our deep dive into India's AI journey. We'll acknowledge the sheer scale and speed of AI adoption and development across the country, highlighting some of the most exciting recent developments. Think breakthroughs in localized language processing, advancements in AI for social good, and the vibrant startup ecosystem thats continuously pushing boundaries. It's not just about the technology itself; it's also about the environment. We'll touch upon the crucial role of policy shifts and governmental initiatives, exploring how India is crafting a regulatory framework that aims to foster innovation while ensuring ethical deployment and data security. This balance is key to sustainable growth. Of course, no journey is without its obstacles. Well also consider the unique challenges India faces, such as digital literacy gaps and infrastructure disparities. Yet, these challenges often spark the most ingenious solutions, leading to immense opportunities in sectors like healthcare, agriculture, education, and financial inclusion. So, whether you're a seasoned AI professional, a student, a policymaker, or simply curious about how technology is shaping the future of one of the world's largest democracies, this segment is for you. Join me as we begin to unlock the incredible potential and intricate dynamics of India's AI landscape. Let's dive in!",
+          "segment_index": 0,
+          "speaker_index": 0
+        }
+      ],
+      "speakers_in_segment": [
+        "Speaker1"
+      ],
+      "total_speaker_segments": 1
+    },
+    {
+      "type": "main",
+      "overview": "AI's Impact on India",
+      "description": "This segment explores the transformative power of AI across various sectors in India, from healthcare to education and finance, highlighting how it's driving innovation and economic growth.",
+      "word_count": 400,
+      "script": "Speaker1: As we discussed in the introduction, India's AI landscape is truly fascinating, a vibrant ecosystem poised for immense growth. Building on that foundation, today we’re diving deeper into the transformative power of AI across various sectors within India itself. It’s not just about theoretical potential; we’re seeing real-world applications driving innovation and economic growth right now. Consider healthcare, for instance. AI is revolutionizing how medical professionals approach patient care. From advanced diagnostic tools that can identify diseases like retinopathy or certain cancers with remarkable accuracy, to AI-powered drug discovery accelerating the development of new medicines, the impact is profound. Imagine rural clinics gaining access to expert diagnostic capabilities through AI, bridging critical gaps in healthcare access. As a woman deeply invested in the future of technology, I find this particularly inspiring – the potential to democratize healthcare is immense. Then there’s the education sector, another area where AI is making significant strides. Personalized learning platforms, intelligent tutoring systems, and AI-driven content creation are tailoring educational experiences to individual students' needs. This isn't just about efficiency; it's about making learning more engaging and effective, especially in a country with such diverse learning environments. AI can help educators identify learning gaps faster and offer targeted interventions, ensuring no student is left behind. And let’s not forget finance. India’s burgeoning digital economy is a fertile ground for AI innovation here. AI algorithms are enhancing fraud detection, securing transactions, and offering personalized financial advice. From robust risk assessment models to algorithmic trading, AI is making financial markets more efficient and accessible. It’s enabling fintech companies to reach previously unbanked populations with innovative solutions, further fueling economic inclusion and growth. What we're witnessing is a holistic transformation. AI isn't merely optimizing existing processes; it's creating entirely new paradigms. It's fostering a culture of innovation, attracting investment, and creating new job opportunities. This technological wave is not just about adopting global trends; it's about India leading the charge in developing unique, localized AI solutions that address its specific challenges and capitalize on its strengths. The trajectory is clear: AI is a pivotal engine for India's continued progress and prosperity, shaping a future that is more connected, intelligent, and equitable for all.",
+      "script_word_count": 479,
+      "warning": "",
+      "key_points": [
+        "Covered AI's Impact on India",
+        "Discussed This segment explores the transformative power of ...",
+        "Segment type: main"
+      ],
+      "summary": "Main segment about AI's Impact on India: This segment explores the transformative power of AI across various sectors in India, from healthcare to education and finance, highlighting how it's driving innovation and economic growth.",
+      "context_flow": "1. Intro: India's AI Landscape - Welcome to 'AI Unlocked,' where we dive into the fascinating world of Artificial Intelligence, especially its burgeoning impact and growth within India. We'll explore recent developments, policy shifts, and the unique challenges and opportunities AI presents in the Indian context.\n2. Main: AI's Impact on India - This segment explores the transformative power of AI across various sectors in India, from healthcare to education and finance, highlighting how it's driving innovation and economic growth.\n3. Qa: Listener Questions on AI - Addressing listener queries about AI in India, covering topics like job displacement, ethical concerns, data privacy, and the future of AI education and entrepreneurship in the country.\n4. Outro: Future of AI in India - Concluding 'AI Unlocked' with a summary of India's AI trajectory, emphasizing the nation's potential to become a global AI leader and the critical steps needed to ensure inclusive and ethical AI development.",
+      "speaker_segments": [
+        {
+          "speaker": "Speaker1",
+          "text": "As we discussed in the introduction, India's AI landscape is truly fascinating, a vibrant ecosystem poised for immense growth. Building on that foundation, today were diving deeper into the transformative power of AI across various sectors within India itself. Its not just about theoretical potential; were seeing real-world applications driving innovation and economic growth right now. Consider healthcare, for instance. AI is revolutionizing how medical professionals approach patient care. From advanced diagnostic tools that can identify diseases like retinopathy or certain cancers with remarkable accuracy, to AI-powered drug discovery accelerating the development of new medicines, the impact is profound. Imagine rural clinics gaining access to expert diagnostic capabilities through AI, bridging critical gaps in healthcare access. As a woman deeply invested in the future of technology, I find this particularly inspiring  the potential to democratize healthcare is immense. Then theres the education sector, another area where AI is making significant strides. Personalized learning platforms, intelligent tutoring systems, and AI-driven content creation are tailoring educational experiences to individual students' needs. This isn't just about efficiency; it's about making learning more engaging and effective, especially in a country with such diverse learning environments. AI can help educators identify learning gaps faster and offer targeted interventions, ensuring no student is left behind. And lets not forget finance. Indias burgeoning digital economy is a fertile ground for AI innovation here. AI algorithms are enhancing fraud detection, securing transactions, and offering personalized financial advice. From robust risk assessment models to algorithmic trading, AI is making financial markets more efficient and accessible. Its enabling fintech companies to reach previously unbanked populations with innovative solutions, further fueling economic inclusion and growth. What we're witnessing is a holistic transformation. AI isn't merely optimizing existing processes; it's creating entirely new paradigms. It's fostering a culture of innovation, attracting investment, and creating new job opportunities. This technological wave is not just about adopting global trends; it's about India leading the charge in developing unique, localized AI solutions that address its specific challenges and capitalize on its strengths. The trajectory is clear: AI is a pivotal engine for India's continued progress and prosperity, shaping a future that is more connected, intelligent, and equitable for all.",
+          "segment_index": 1,
+          "speaker_index": 0
+        }
+      ],
+      "speakers_in_segment": [
+        "Speaker1"
+      ],
+      "total_speaker_segments": 1
+    },
+    {
+      "type": "qa",
+      "overview": "Listener Questions on AI",
+      "description": "Addressing listener queries about AI in India, covering topics like job displacement, ethical concerns, data privacy, and the future of AI education and entrepreneurship in the country.",
+      "word_count": 600,
+      "script": "Speaker1: Alright, we're moving into a segment I always look forward to: Listener Questions! It's fantastic to hear from all of you, and your queries truly show how deeply AI is resonating across India. I've sifted through a mountain of questions, and picked a few that really cut to the heart of what we've been discussing, especially concerning India's unique position in the AI revolution. As a female host, I often find these direct interactions incredibly insightful, as they highlight the real-world concerns and hopes people have.\nSpeaker1: Our first question comes from Priya in Bengaluru: 'With AI advancing so rapidly, how concerned should we be about job displacement in India, especially in sectors like IT and customer service? Are there strategies to mitigate this?' That's a crucial point, Priya. Based on what we've covered in our segment on AI's Impact on India, we know AI *will* transform the job market. It's not about jobs disappearing, but evolving. Repetitive, rule-based tasks are most susceptible to automation. However, AI also creates new roles in areas like AI development, data science, ethical AI oversight, and even creative fields where AI is a powerful tool. The key for India, as we explored, lies in reskilling and upskilling our workforce. Government initiatives and private sector partnerships are crucial, focusing on digital and AI literacy, and fostering soft skills AI can't easily replicate – critical thinking, emotional intelligence, and complex problem-solving. So, while vigilance is necessary, panic isn't; it's an opportunity for our workforce to adapt and move into higher-value roles.\nSpeaker1: Next, Rohan in Mumbai asks: 'Given the vast amount of data being generated in India, what are the primary ethical concerns and data privacy challenges associated with AI development here, and how are they being addressed?' Rohan, that's an excellent and vital question. Drawing from our earlier discussion on India's AI Landscape, we highlighted that India's massive digital population presents both immense potential and significant challenges regarding data. Ethical concerns largely revolve around algorithmic bias – ensuring AI systems don't perpetuate or amplify existing societal inequalities, especially in areas like credit scoring or healthcare. Data privacy, on the other hand, is about safeguarding individual information. As a female host, I believe robust regulations are absolutely essential. India is progressing with its Digital Personal Data Protection Act, providing a comprehensive framework for data handling. Beyond legislation, it's about fostering a culture of responsible AI development among companies and researchers, emphasizing transparency, accountability, and user consent. We must ensure AI systems reflect our values and protect our citizens' rights.\nSpeaker1: Our final question for this segment comes from Anjali in Hyderabad, looking towards the future: 'What are the opportunities for AI education and entrepreneurship in India, especially for young people looking to enter this field?' Anjali, this is where the excitement truly builds! Based on what we've covered regarding India's AI Landscape and its transformative power, the opportunities are immense. For education, there's growing emphasis on integrating AI and data science into university curricula, and even at school levels. Online platforms, bootcamps, and certification programs are also making AI education more accessible. The focus isn't just on coding but on understanding AI principles, machine learning, and ethical implications. For entrepreneurship, India is a hotbed of innovation. We're seeing a surge in AI startups across various sectors – health tech, agri-tech, fintech, and education. The availability of a large talent pool, a supportive government ecosystem through initiatives like Startup India, and increasing venture capital interest are all contributing factors. My advice to young people, from my own perspective, would be to not just learn the technical aspects but also cultivate a deep understanding of real-world problems AI can solve. Look for niches, collaborate, and don't be afraid to experiment. The future of AI in India, driven by this entrepreneurial spirit and a well-educated workforce, looks incredibly promising.\nSpeaker1: And that brings us to the end of our listener questions segment. Thank you again to everyone who sent in their insightful questions. It's clear that AI Unlocked truly resonates with our audience, and I'm so grateful for your engagement.",
+      "script_word_count": 732,
+      "warning": "",
+      "key_points": [
+        "Covered Listener Questions on AI",
+        "Discussed Addressing listener queries about AI in India, cov...",
+        "Segment type: qa"
+      ],
+      "summary": "Qa segment about Listener Questions on AI: Addressing listener queries about AI in India, covering topics like job displacement, ethical concerns, data privacy, and the future of AI education and entrepreneurship in the country.",
+      "context_flow": "1. Intro: India's AI Landscape - Welcome to 'AI Unlocked,' where we dive into the fascinating world of Artificial Intelligence, especially its burgeoning impact and growth within India. We'll explore recent developments, policy shifts, and the unique challenges and opportunities AI presents in the Indian context.\n2. Main: AI's Impact on India - This segment explores the transformative power of AI across various sectors in India, from healthcare to education and finance, highlighting how it's driving innovation and economic growth.\n3. Qa: Listener Questions on AI - Addressing listener queries about AI in India, covering topics like job displacement, ethical concerns, data privacy, and the future of AI education and entrepreneurship in the country.\n4. Outro: Future of AI in India - Concluding 'AI Unlocked' with a summary of India's AI trajectory, emphasizing the nation's potential to become a global AI leader and the critical steps needed to ensure inclusive and ethical AI development.",
+      "speaker_segments": [
+        {
+          "speaker": "Speaker1",
+          "text": "Alright, we're moving into a segment I always look forward to: Listener Questions! It's fantastic to hear from all of you, and your queries truly show how deeply AI is resonating across India. I've sifted through a mountain of questions, and picked a few that really cut to the heart of what we've been discussing, especially concerning India's unique position in the AI revolution. As a female host, I often find these direct interactions incredibly insightful, as they highlight the real-world concerns and hopes people have.",
+          "segment_index": 2,
+          "speaker_index": 0
+        },
+        {
+          "speaker": "Speaker1",
+          "text": "Our first question comes from Priya in Bengaluru: 'With AI advancing so rapidly, how concerned should we be about job displacement in India, especially in sectors like IT and customer service? Are there strategies to mitigate this?' That's a crucial point, Priya. Based on what we've covered in our segment on AI's Impact on India, we know AI *will* transform the job market. It's not about jobs disappearing, but evolving. Repetitive, rule-based tasks are most susceptible to automation. However, AI also creates new roles in areas like AI development, data science, ethical AI oversight, and even creative fields where AI is a powerful tool. The key for India, as we explored, lies in reskilling and upskilling our workforce. Government initiatives and private sector partnerships are crucial, focusing on digital and AI literacy, and fostering soft skills AI can't easily replicate  critical thinking, emotional intelligence, and complex problem-solving. So, while vigilance is necessary, panic isn't; it's an opportunity for our workforce to adapt and move into higher-value roles.",
+          "segment_index": 2,
+          "speaker_index": 1
+        },
+        {
+          "speaker": "Speaker1",
+          "text": "Next, Rohan in Mumbai asks: 'Given the vast amount of data being generated in India, what are the primary ethical concerns and data privacy challenges associated with AI development here, and how are they being addressed?' Rohan, that's an excellent and vital question. Drawing from our earlier discussion on India's AI Landscape, we highlighted that India's massive digital population presents both immense potential and significant challenges regarding data. Ethical concerns largely revolve around algorithmic bias  ensuring AI systems don't perpetuate or amplify existing societal inequalities, especially in areas like credit scoring or healthcare. Data privacy, on the other hand, is about safeguarding individual information. As a female host, I believe robust regulations are absolutely essential. India is progressing with its Digital Personal Data Protection Act, providing a comprehensive framework for data handling. Beyond legislation, it's about fostering a culture of responsible AI development among companies and researchers, emphasizing transparency, accountability, and user consent. We must ensure AI systems reflect our values and protect our citizens' rights.",
+          "segment_index": 2,
+          "speaker_index": 2
+        },
+        {
+          "speaker": "Speaker1",
+          "text": "Our final question for this segment comes from Anjali in Hyderabad, looking towards the future: 'What are the opportunities for AI education and entrepreneurship in India, especially for young people looking to enter this field?' Anjali, this is where the excitement truly builds! Based on what we've covered regarding India's AI Landscape and its transformative power, the opportunities are immense. For education, there's growing emphasis on integrating AI and data science into university curricula, and even at school levels. Online platforms, bootcamps, and certification programs are also making AI education more accessible. The focus isn't just on coding but on understanding AI principles, machine learning, and ethical implications. For entrepreneurship, India is a hotbed of innovation. We're seeing a surge in AI startups across various sectors  health tech, agri-tech, fintech, and education. The availability of a large talent pool, a supportive government ecosystem through initiatives like Startup India, and increasing venture capital interest are all contributing factors. My advice to young people, from my own perspective, would be to not just learn the technical aspects but also cultivate a deep understanding of real-world problems AI can solve. Look for niches, collaborate, and don't be afraid to experiment. The future of AI in India, driven by this entrepreneurial spirit and a well-educated workforce, looks incredibly promising.",
+          "segment_index": 2,
+          "speaker_index": 3
+        },
+        {
+          "speaker": "Speaker1",
+          "text": "And that brings us to the end of our listener questions segment. Thank you again to everyone who sent in their insightful questions. It's clear that AI Unlocked truly resonates with our audience, and I'm so grateful for your engagement.",
+          "segment_index": 2,
+          "speaker_index": 4
+        }
+      ],
+      "speakers_in_segment": [
+        "Speaker1"
+      ],
+      "total_speaker_segments": 5
+    },
+    {
+      "type": "outro",
+      "overview": "Future of AI in India",
+      "description": "Concluding 'AI Unlocked' with a summary of India's AI trajectory, emphasizing the nation's potential to become a global AI leader and the critical steps needed to ensure inclusive and ethical AI development.",
+      "word_count": 300,
+      "script": "Speaker1: And so, we reach the conclusion of our 'AI Unlocked' series. As your female host, I've genuinely enjoyed guiding you through this fascinating journey into the world of Artificial Intelligence, particularly its burgeoning presence in India.\n\nThroughout our conversation today, we began by painting a broad picture of India's dynamic AI landscape, setting the stage for understanding the incredible opportunities and unique challenges ahead. We delved into how this technology is a transformative force shaping various sectors across the nation.\n\nFrom our comprehensive discussion, we explored the profound AI's Impact on India, witnessing how it's revolutionizing healthcare, agriculture, finance, and education. We saw its power to drive economic growth, enhance efficiency, and address societal issues, highlighting India's immense potential for innovation. We also briefly touched upon your insightful listener questions on AI, underscoring the public's keen interest and the critical need for clear communication.\n\nLooking ahead, the future of AI in India is not merely promising; it's poised for global leadership. India has the talent, data, and drive to become a significant player. However, as we've explored together, achieving this requires concerted effort. We must prioritize inclusive AI development, ensuring benefits reach every corner of society. Ethical considerations must be at the forefront: robust data privacy, algorithmic fairness, and accountability are fundamental pillars.\n\nCritical steps involve significant investment in research and development, fostering a skilled workforce through education, and establishing clear, forward-thinking regulations. India's unique demographic dividend and spirit of innovation can set a precedent for embracing AI responsibly and effectively.\n\nThank you for tuning into 'AI Unlocked.' It's been a privilege to share these insights. I hope our discussions have sparked curiosity and encouraged you to think about AI's incredible future for India and the world. Goodbye for now.",
+      "script_word_count": 360,
+      "warning": "",
+      "key_points": [
+        "Covered Future of AI in India",
+        "Discussed Concluding 'AI Unlocked' with a summary of India's...",
+        "Segment type: outro"
+      ],
+      "summary": "Outro segment about Future of AI in India: Concluding 'AI Unlocked' with a summary of India's AI trajectory, emphasizing the nation's potential to become a global AI leader and the critical steps needed to ensure inclusive and ethical AI development.",
+      "context_flow": "1. Intro: India's AI Landscape - Welcome to 'AI Unlocked,' where we dive into the fascinating world of Artificial Intelligence, especially its burgeoning impact and growth within India. We'll explore recent developments, policy shifts, and the unique challenges and opportunities AI presents in the Indian context.\n2. Main: AI's Impact on India - This segment explores the transformative power of AI across various sectors in India, from healthcare to education and finance, highlighting how it's driving innovation and economic growth.\n3. Qa: Listener Questions on AI - Addressing listener queries about AI in India, covering topics like job displacement, ethical concerns, data privacy, and the future of AI education and entrepreneurship in the country.\n4. Outro: Future of AI in India - Concluding 'AI Unlocked' with a summary of India's AI trajectory, emphasizing the nation's potential to become a global AI leader and the critical steps needed to ensure inclusive and ethical AI development.",
+      "speaker_segments": [
+        {
+          "speaker": "Speaker1",
+          "text": "And so, we reach the conclusion of our 'AI Unlocked' series. As your female host, I've genuinely enjoyed guiding you through this fascinating journey into the world of Artificial Intelligence, particularly its burgeoning presence in India. Throughout our conversation today, we began by painting a broad picture of India's dynamic AI landscape, setting the stage for understanding the incredible opportunities and unique challenges ahead. We delved into how this technology is a transformative force shaping various sectors across the nation. From our comprehensive discussion, we explored the profound AI's Impact on India, witnessing how it's revolutionizing healthcare, agriculture, finance, and education. We saw its power to drive economic growth, enhance efficiency, and address societal issues, highlighting India's immense potential for innovation. We also briefly touched upon your insightful listener questions on AI, underscoring the public's keen interest and the critical need for clear communication. Looking ahead, the future of AI in India is not merely promising; it's poised for global leadership. India has the talent, data, and drive to become a significant player. However, as we've explored together, achieving this requires concerted effort. We must prioritize inclusive AI development, ensuring benefits reach every corner of society. Ethical considerations must be at the forefront: robust data privacy, algorithmic fairness, and accountability are fundamental pillars. Critical steps involve significant investment in research and development, fostering a skilled workforce through education, and establishing clear, forward-thinking regulations. India's unique demographic dividend and spirit of innovation can set a precedent for embracing AI responsibly and effectively. Thank you for tuning into 'AI Unlocked.' It's been a privilege to share these insights. I hope our discussions have sparked curiosity and encouraged you to think about AI's incredible future for India and the world. Goodbye for now.",
+          "segment_index": 3,
+          "speaker_index": 0
+        }
+      ],
+      "speakers_in_segment": [
+        "Speaker1"
+      ],
+      "total_speaker_segments": 1
+    },
+    {
+      "type": "speaker_info",
+      "speaker_statistics": {
+        "total_speakers": 1,
+        "speakers": [
+          "Speaker1"
+        ],
+        "speaker_word_counts": {
+          "Speaker1": 1592
+        },
+        "speaker_segment_counts": {
+          "Speaker1": 8
+        },
+        "total_segments": 4
+      }
+    }
+  ],
+  "duration_minutes": 10,
+  "meta": {
+    "topic": "AI",
+    "description": "AI",
+    "location": "India",
+    "num_speakers": 1,
+    "speaker_voices": null,
+    "tone": "conversational"
+  }
+}

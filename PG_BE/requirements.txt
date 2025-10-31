@@ -1,0 +1,41 @@
+# PodGenix Dependencies
+# Core FastAPI and server
+fastapi
+uvicorn[standard]
+pydantic
+
+# LangChain and AI - Updated to compatible versions
+langchain
+langchain-google-genai
+langchain-core
+langgraph
+google-generativeai
+
+# HTTP and API
+requests
+httpx
+
+# Utilities
+python-multipart
+python-jose[cryptography]
+passlib[bcrypt]
+
+# Text-to-Speech
+piper-tts
+soundfile
+numpy
+Pillow
+
+
+# Web Scraping
+beautifulsoup4
+selenium
+lxml
+# Development and testing
+pytest
+pytest-asyncio
+black
+flake8
+
+# Optional: For production deployment
+gunicorn

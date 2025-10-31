@@ -1,0 +1,167 @@
+{
+  "segments": [
+    {
+      "type": "intro",
+      "overview": "AI in Smart India Hackathon",
+      "description": "Welcome to 'Future Forward India,' diving into AI innovation at Smart India Hackathon 2024.",
+      "word_count": 300,
+      "script": "Speaker1: Hello, and a very warm welcome to 'Future Forward India'! I'm your host, Maya Sharma, and as a female voice deeply passionate about technological advancements, I'm absolutely thrilled you've tuned in for today's episode. We're about to embark on an exciting journey, delving headfirst into one of the most dynamic intersections of innovation and national development: the Smart India Hackathon 2024, with a particular spotlight on the transformative power of Artificial Intelligence within it.\n\nThe Smart India Hackathon isn't merely an event; it's a colossal, nation-wide movement that brilliantly harnesses the ingenuity and problem-solving prowess of young minds. Its core mission is to devise innovative solutions for real-world challenges presented by various government ministries, industries, and organizations across the country. And this year, in 2024, AI isn't just a trendy buzzword; it's undeniably the central engine driving many of these groundbreaking solutions. We're talking about practical applications that stretch across diverse sectors – from significantly enhancing public services and optimizing crucial resource management to revolutionizing environmental monitoring and even vastly improving disaster response mechanisms. AI is unequivocally proving itself to be an indispensable tool in shaping a smarter, more efficient, and more resilient India.\n\nThroughout this captivating episode, you, our valued listener, will gain an exclusive, behind-the-scenes insight into how thousands of bright students are leveraging cutting-edge AI technologies. We'll explore the sophisticated realms of machine learning, the nuances of natural language processing, and the precision of computer vision – all being used to craft ingenious, functional prototypes. We’ll dive into the specific challenges they bravely tackled, the remarkably creative solutions they meticulously devised, and the immense, tangible potential these projects hold for the future trajectory of our nation. You’ll get a real sense of the electric energy, the collaborative spirit, the late nights fueled by dedication, and the sheer brilliance that collectively defines this incredible, high-stakes competition. Prepare to be profoundly inspired by the next generation of Indian innovators who are not just dreaming of a better future but are actively and passionately building it, one sophisticated AI solution at a time. This is 'Future Forward India,' and we're just getting started on our deep dive into the heart of AI innovation at the Smart India Hackathon 2024. Stay with us; you won't want to miss a moment!",
+      "script_word_count": 379,
+      "warning": "",
+      "key_points": [
+        "Covered AI in Smart India Hackathon",
+        "Discussed Welcome to 'Future Forward India,' diving into AI ...",
+        "Segment type: intro"
+      ],
+      "summary": "Intro segment about AI in Smart India Hackathon: Welcome to 'Future Forward India,' diving into AI innovation at Smart India Hackathon 2024.",
+      "context_flow": "1. Intro: AI in Smart India Hackathon - Welcome to 'Future Forward India,' diving into AI innovation at Smart India Hackathon 2024.\n2. Main: Hackathon's AI Impact - Exploring key AI themes and groundbreaking projects emerging from Smart India Hackathon 2024.\n3. Qa: AI Innovation Q&A - Addressing common questions about AI innovation, its challenges, and future at SIH 2024.\n4. Outro: Future of AI in India - Recap of AI innovations at SIH 2024 and the promising future of AI in India.",
+      "speaker_segments": [
+        {
+          "speaker": "Speaker1",
+          "text": "Hello, and a very warm welcome to 'Future Forward India'! I'm your host, Maya Sharma, and as a female voice deeply passionate about technological advancements, I'm absolutely thrilled you've tuned in for today's episode. We're about to embark on an exciting journey, delving headfirst into one of the most dynamic intersections of innovation and national development: the Smart India Hackathon 2024, with a particular spotlight on the transformative power of Artificial Intelligence within it. The Smart India Hackathon isn't merely an event; it's a colossal, nation-wide movement that brilliantly harnesses the ingenuity and problem-solving prowess of young minds. Its core mission is to devise innovative solutions for real-world challenges presented by various government ministries, industries, and organizations across the country. And this year, in 2024, AI isn't just a trendy buzzword; it's undeniably the central engine driving many of these groundbreaking solutions. We're talking about practical applications that stretch across diverse sectors  from significantly enhancing public services and optimizing crucial resource management to revolutionizing environmental monitoring and even vastly improving disaster response mechanisms. AI is unequivocally proving itself to be an indispensable tool in shaping a smarter, more efficient, and more resilient India. Throughout this captivating episode, you, our valued listener, will gain an exclusive, behind-the-scenes insight into how thousands of bright students are leveraging cutting-edge AI technologies. We'll explore the sophisticated realms of machine learning, the nuances of natural language processing, and the precision of computer vision  all being used to craft ingenious, functional prototypes. Well dive into the specific challenges they bravely tackled, the remarkably creative solutions they meticulously devised, and the immense, tangible potential these projects hold for the future trajectory of our nation. Youll get a real sense of the electric energy, the collaborative spirit, the late nights fueled by dedication, and the sheer brilliance that collectively defines this incredible, high-stakes competition. Prepare to be profoundly inspired by the next generation of Indian innovators who are not just dreaming of a better future but are actively and passionately building it, one sophisticated AI solution at a time. This is 'Future Forward India,' and we're just getting started on our deep dive into the heart of AI innovation at the Smart India Hackathon 2024. Stay with us; you won't want to miss a moment!",
+          "segment_index": 0,
+          "speaker_index": 0
+        }
+      ],
+      "speakers_in_segment": [
+        "Speaker1"
+      ],
+      "total_speaker_segments": 1
+    },
+    {
+      "type": "main",
+      "overview": "Hackathon's AI Impact",
+      "description": "Exploring key AI themes and groundbreaking projects emerging from Smart India Hackathon 2024.",
+      "word_count": 200,
+      "script": "Speaker1: As we discussed in the introduction to 'Future Forward India,' our journey into artificial intelligence truly begins right now, specifically with a deep dive into the Smart India Hackathon 2024. Building on what we've established about the sheer scale and innovative spirit of this monumental event, this segment, 'Hackathon's AI Impact,' really hones in on the groundbreaking AI projects and the pivotal themes that emerged. From my perspective as a male host deeply invested in technological advancements, it was truly inspiring to witness the incredible ingenuity on display. We saw a remarkable array of solutions, each pushing the boundaries of what AI can achieve. For instance, teams developed sophisticated AI-driven waste management systems, not just for sorting but for predicting accumulation patterns, directly contributing to environmental sustainability. In healthcare, we observed transformative diagnostics utilizing advanced machine learning algorithms for early disease detection, offering hope for countless lives. Furthermore, the hackathon showcased innovations in enhancing public services through intelligent, multilingual chatbots designed to streamline citizen interactions with government agencies. These weren't merely theoretical concepts; these were tangible, working prototypes developed by bright young minds, demonstrating AI's immense, practical potential to solve real-world problems. The Smart India Hackathon wasn't just about lines of code; it was a powerful showcase of how AI can be a profound force for positive, systemic change across various critical sectors, unequivocally laying the groundwork for a truly smarter, more efficient India. It truly highlighted the future-forward thinking of our nation's youth.",
+      "script_word_count": 244,
+      "warning": "",
+      "key_points": [
+        "Covered Hackathon's AI Impact",
+        "Discussed Exploring key AI themes and groundbreaking project...",
+        "Segment type: main"
+      ],
+      "summary": "Main segment about Hackathon's AI Impact: Exploring key AI themes and groundbreaking projects emerging from Smart India Hackathon 2024.",
+      "context_flow": "1. Intro: AI in Smart India Hackathon - Welcome to 'Future Forward India,' diving into AI innovation at Smart India Hackathon 2024.\n2. Main: Hackathon's AI Impact - Exploring key AI themes and groundbreaking projects emerging from Smart India Hackathon 2024.\n3. Qa: AI Innovation Q&A - Addressing common questions about AI innovation, its challenges, and future at SIH 2024.\n4. Outro: Future of AI in India - Recap of AI innovations at SIH 2024 and the promising future of AI in India.",
+      "speaker_segments": [
+        {
+          "speaker": "Speaker1",
+          "text": "As we discussed in the introduction to 'Future Forward India,' our journey into artificial intelligence truly begins right now, specifically with a deep dive into the Smart India Hackathon 2024. Building on what we've established about the sheer scale and innovative spirit of this monumental event, this segment, 'Hackathon's AI Impact,' really hones in on the groundbreaking AI projects and the pivotal themes that emerged. From my perspective as a male host deeply invested in technological advancements, it was truly inspiring to witness the incredible ingenuity on display. We saw a remarkable array of solutions, each pushing the boundaries of what AI can achieve. For instance, teams developed sophisticated AI-driven waste management systems, not just for sorting but for predicting accumulation patterns, directly contributing to environmental sustainability. In healthcare, we observed transformative diagnostics utilizing advanced machine learning algorithms for early disease detection, offering hope for countless lives. Furthermore, the hackathon showcased innovations in enhancing public services through intelligent, multilingual chatbots designed to streamline citizen interactions with government agencies. These weren't merely theoretical concepts; these were tangible, working prototypes developed by bright young minds, demonstrating AI's immense, practical potential to solve real-world problems. The Smart India Hackathon wasn't just about lines of code; it was a powerful showcase of how AI can be a profound force for positive, systemic change across various critical sectors, unequivocally laying the groundwork for a truly smarter, more efficient India. It truly highlighted the future-forward thinking of our nation's youth.",
+          "segment_index": 1,
+          "speaker_index": 0
+        }
+      ],
+      "speakers_in_segment": [
+        "Speaker1"
+      ],
+      "total_speaker_segments": 1
+    },
+    {
+      "type": "qa",
+      "overview": "AI Innovation Q&A",
+      "description": "Addressing common questions about AI innovation, its challenges, and future at SIH 2024.",
+      "word_count": 600,
+      "script": "Speaker1: We've had some truly engaging discussions so far on 'Future Forward India,' especially drawing from our earlier discussion about the AI in Smart India Hackathon and how it truly kickstarts innovation. It's clear that AI is not just a buzzword, but a transformative force. Now, we've opened the floor to our audience, and the questions are pouring in, which is fantastic! As a female host, I love seeing this level of engagement. Let's dive into the first one.\n\nSpeaker1: Our first question asks: 'How do the projects developed at SIH, specifically those leveraging AI, move beyond just being prototypes to actually addressing real-world problems and making a tangible impact?' This is a critical point, and it ties directly into what we covered about the Hackathon's AI Impact. The journey from a hackathon idea to a real-world solution is multifaceted. At SIH, the focus isn't just on ideation, but on problem-solving with a clear societal or industrial application. Teams are often given real-world problem statements, sometimes directly from government ministries or industries. This immediately grounds their AI solutions in practical needs. Beyond the event itself, many of these groundbreaking projects receive mentorship and incubation support. We've seen examples where the most promising AI innovations are picked up by government initiatives, start-up accelerators, or even directly by the problem statement providers for further development and deployment. The very structure of SIH encourages a solution-oriented mindset, pushing participants to consider scalability, user-friendliness, and sustainability from day one. It’s not just about building something cool, but something impactful that can actually change lives or improve systems.\n\nSpeaker1: That's a really comprehensive insight into the post-hackathon journey. Building on that, and as we explored in previous segments about the key AI themes and groundbreaking projects, another listener is curious: 'What are some of the biggest challenges young developers face when trying to implement cutting-edge AI innovations in a hackathon setting, and how does SIH help them overcome these hurdles?' This is an excellent question that gets to the heart of the developer experience. From my perspective, one of the primary challenges is often data access and quality. AI models thrive on robust, diverse datasets, which aren't always readily available or easy to process within a limited hackathon timeframe. Another significant hurdle is the steep learning curve for highly specialized AI technologies; not every team member is an expert in every facet of AI. Resource constraints, such as computational power or access to specific AI platforms, can also be limiting. However, SIH addresses these by providing a supportive ecosystem. They often offer pre-hackathon workshops to upskill participants in relevant AI tools and techniques. Mentors, who are experts in AI and various domains, are crucial, guiding teams through technical roadblocks and refining their problem-solving approaches. Furthermore, the collaborative environment itself fosters peer learning, where teams can share knowledge and even resources. The hackathon also often partners with cloud providers or tech companies to offer access to computational resources and APIs, leveling the playing field for all participants. It's about empowering them, not just challenging them.\n\nSpeaker1: Those are crucial points for nurturing talent and ensuring equitable access to innovation. Now, looking ahead, and linking back to our welcome to 'Future Forward India,' diving into AI's immense potential, we have a forward-looking question: 'Considering the rapid pace of AI development showcased at events like SIH, what do you, as a female host observing these trends, see as the most significant future applications of these innovations, particularly in a broader national context?' This is where the vision truly comes alive. I believe the future applications are incredibly diverse and impactful. We'll see AI transforming public services, making them more efficient and accessible, from smart governance systems to predictive healthcare analytics that can identify outbreaks or personalize treatment plans. In agriculture, AI-driven precision farming can optimize yields and conserve resources. Education will be revolutionized by personalized learning platforms and intelligent tutoring systems. Furthermore, AI will play a vital role in disaster management, climate change mitigation, and enhancing national security. The beauty of the innovations emerging from SIH is their inherent focus on India's unique challenges and opportunities. These aren't just theoretical advancements; they're practical, scalable solutions designed for our specific context. The aggregation of these small, brilliant projects across various sectors will collectively drive a massive leap forward for the nation, creating a truly 'Future Forward India' where technology serves humanity.\n\nSpeaker1: That was an insightful look into the future. Thank you to everyone who submitted questions. It's been a truly enlightening Q&A segment, reaffirming the incredible potential of AI innovation emerging from platforms like the Smart India Hackathon. We've covered a lot of ground today, from the foundational impact of AI at SIH to the challenges and the exciting future that lies ahead. It’s clear that the energy and ingenuity we discussed, especially exploring key AI themes and groundbreaking project developments, are not just theoretical but are actively shaping our tomorrow. Stay with us as we continue to explore more fascinating aspects of technology and innovation.",
+      "script_word_count": 730,
+      "warning": "",
+      "key_points": [
+        "Covered AI Innovation Q&A",
+        "Discussed Addressing common questions about AI innovation, i...",
+        "Segment type: qa"
+      ],
+      "summary": "Qa segment about AI Innovation Q&A: Addressing common questions about AI innovation, its challenges, and future at SIH 2024.",
+      "context_flow": "1. Intro: AI in Smart India Hackathon - Welcome to 'Future Forward India,' diving into AI innovation at Smart India Hackathon 2024.\n2. Main: Hackathon's AI Impact - Exploring key AI themes and groundbreaking projects emerging from Smart India Hackathon 2024.\n3. Qa: AI Innovation Q&A - Addressing common questions about AI innovation, its challenges, and future at SIH 2024.\n4. Outro: Future of AI in India - Recap of AI innovations at SIH 2024 and the promising future of AI in India.",
+      "speaker_segments": [
+        {
+          "speaker": "Speaker1",
+          "text": "We've had some truly engaging discussions so far on 'Future Forward India,' especially drawing from our earlier discussion about the AI in Smart India Hackathon and how it truly kickstarts innovation. It's clear that AI is not just a buzzword, but a transformative force. Now, we've opened the floor to our audience, and the questions are pouring in, which is fantastic! As a female host, I love seeing this level of engagement. Let's dive into the first one.",
+          "segment_index": 2,
+          "speaker_index": 0
+        },
+        {
+          "speaker": "Speaker1",
+          "text": "Our first question asks: 'How do the projects developed at SIH, specifically those leveraging AI, move beyond just being prototypes to actually addressing real-world problems and making a tangible impact?' This is a critical point, and it ties directly into what we covered about the Hackathon's AI Impact. The journey from a hackathon idea to a real-world solution is multifaceted. At SIH, the focus isn't just on ideation, but on problem-solving with a clear societal or industrial application. Teams are often given real-world problem statements, sometimes directly from government ministries or industries. This immediately grounds their AI solutions in practical needs. Beyond the event itself, many of these groundbreaking projects receive mentorship and incubation support. We've seen examples where the most promising AI innovations are picked up by government initiatives, start-up accelerators, or even directly by the problem statement providers for further development and deployment. The very structure of SIH encourages a solution-oriented mindset, pushing participants to consider scalability, user-friendliness, and sustainability from day one. Its not just about building something cool, but something impactful that can actually change lives or improve systems.",
+          "segment_index": 2,
+          "speaker_index": 1
+        },
+        {
+          "speaker": "Speaker1",
+          "text": "That's a really comprehensive insight into the post-hackathon journey. Building on that, and as we explored in previous segments about the key AI themes and groundbreaking projects, another listener is curious: 'What are some of the biggest challenges young developers face when trying to implement cutting-edge AI innovations in a hackathon setting, and how does SIH help them overcome these hurdles?' This is an excellent question that gets to the heart of the developer experience. From my perspective, one of the primary challenges is often data access and quality. AI models thrive on robust, diverse datasets, which aren't always readily available or easy to process within a limited hackathon timeframe. Another significant hurdle is the steep learning curve for highly specialized AI technologies; not every team member is an expert in every facet of AI. Resource constraints, such as computational power or access to specific AI platforms, can also be limiting. However, SIH addresses these by providing a supportive ecosystem. They often offer pre-hackathon workshops to upskill participants in relevant AI tools and techniques. Mentors, who are experts in AI and various domains, are crucial, guiding teams through technical roadblocks and refining their problem-solving approaches. Furthermore, the collaborative environment itself fosters peer learning, where teams can share knowledge and even resources. The hackathon also often partners with cloud providers or tech companies to offer access to computational resources and APIs, leveling the playing field for all participants. It's about empowering them, not just challenging them.",
+          "segment_index": 2,
+          "speaker_index": 2
+        },
+        {
+          "speaker": "Speaker1",
+          "text": "Those are crucial points for nurturing talent and ensuring equitable access to innovation. Now, looking ahead, and linking back to our welcome to 'Future Forward India,' diving into AI's immense potential, we have a forward-looking question: 'Considering the rapid pace of AI development showcased at events like SIH, what do you, as a female host observing these trends, see as the most significant future applications of these innovations, particularly in a broader national context?' This is where the vision truly comes alive. I believe the future applications are incredibly diverse and impactful. We'll see AI transforming public services, making them more efficient and accessible, from smart governance systems to predictive healthcare analytics that can identify outbreaks or personalize treatment plans. In agriculture, AI-driven precision farming can optimize yields and conserve resources. Education will be revolutionized by personalized learning platforms and intelligent tutoring systems. Furthermore, AI will play a vital role in disaster management, climate change mitigation, and enhancing national security. The beauty of the innovations emerging from SIH is their inherent focus on India's unique challenges and opportunities. These aren't just theoretical advancements; they're practical, scalable solutions designed for our specific context. The aggregation of these small, brilliant projects across various sectors will collectively drive a massive leap forward for the nation, creating a truly 'Future Forward India' where technology serves humanity.",
+          "segment_index": 2,
+          "speaker_index": 3
+        },
+        {
+          "speaker": "Speaker1",
+          "text": "That was an insightful look into the future. Thank you to everyone who submitted questions. It's been a truly enlightening Q&A segment, reaffirming the incredible potential of AI innovation emerging from platforms like the Smart India Hackathon. We've covered a lot of ground today, from the foundational impact of AI at SIH to the challenges and the exciting future that lies ahead. Its clear that the energy and ingenuity we discussed, especially exploring key AI themes and groundbreaking project developments, are not just theoretical but are actively shaping our tomorrow. Stay with us as we continue to explore more fascinating aspects of technology and innovation.",
+          "segment_index": 2,
+          "speaker_index": 4
+        }
+      ],
+      "speakers_in_segment": [
+        "Speaker1"
+      ],
+      "total_speaker_segments": 5
+    },
+    {
+      "type": "outro",
+      "overview": "Future of AI in India",
+      "description": "Recap of AI innovations at SIH 2024 and the promising future of AI in India.",
+      "word_count": 300,
+      "script": "Speaker1: As your female host, I want to extend my sincere gratitude for joining us on 'Future Forward India' today. What an insightful and exhilarating exploration it has been into the heart of AI innovation! As we've explored today, we began our journey by shining a spotlight on the critical role of AI within the Smart India Hackathon. We discussed how this premier national platform isn't just a competition, but a vibrant ecosystem where the brightest young minds converge, pushing the boundaries of what's possible with artificial intelligence to address pressing societal needs. We truly welcomed you to a deep dive into how AI is being leveraged for national impact.\n\nThroughout our discussion, we then pivoted to meticulously analyze the Hackathon's AI Impact, uncovering the sheer breadth and depth of the groundbreaking projects that emerged from SIH 2024. We delved into various key AI themes, from machine learning applications in agriculture to sophisticated natural language processing solutions for governance, and even computer vision systems enhancing public safety. The ingenuity and practical applicability demonstrated by these teams were truly remarkable, showcasing how AI is not just theoretical but a powerful tool for tangible change across diverse sectors. It was a clear demonstration of how innovation is being fostered at the grassroots level.\n\nFrom our comprehensive conversation, it becomes undeniably clear that the future of AI in India is not just promising, but exceptionally bright and dynamic. The energy, creativity, and problem-solving prowess witnessed at SIH 2024 are a powerful testament to our nation's burgeoning talent pool and its commitment to technological advancement. These young innovators are not merely participating in an event; they are actively shaping the technological landscape, laying robust foundations for an AI-powered India that is more intelligent, sustainable, and globally competitive. The potential for India to emerge as a global leader in AI development and deployment is immense, driven by such initiatives. Thank you for tuning in and discovering the exciting trajectory of AI with us today.",
+      "script_word_count": 359,
+      "warning": "",
+      "key_points": [
+        "Covered Future of AI in India",
+        "Discussed Recap of AI innovations at SIH 2024 and the promis...",
+        "Segment type: outro"
+      ],
+      "summary": "Outro segment about Future of AI in India: Recap of AI innovations at SIH 2024 and the promising future of AI in India.",
+      "context_flow": "1. Intro: AI in Smart India Hackathon - Welcome to 'Future Forward India,' diving into AI innovation at Smart India Hackathon 2024.\n2. Main: Hackathon's AI Impact - Exploring key AI themes and groundbreaking projects emerging from Smart India Hackathon 2024.\n3. Qa: AI Innovation Q&A - Addressing common questions about AI innovation, its challenges, and future at SIH 2024.\n4. Outro: Future of AI in India - Recap of AI innovations at SIH 2024 and the promising future of AI in India.",
+      "speaker_segments": [
+        {
+          "speaker": "Speaker1",
+          "text": "As your female host, I want to extend my sincere gratitude for joining us on 'Future Forward India' today. What an insightful and exhilarating exploration it has been into the heart of AI innovation! As we've explored today, we began our journey by shining a spotlight on the critical role of AI within the Smart India Hackathon. We discussed how this premier national platform isn't just a competition, but a vibrant ecosystem where the brightest young minds converge, pushing the boundaries of what's possible with artificial intelligence to address pressing societal needs. We truly welcomed you to a deep dive into how AI is being leveraged for national impact. Throughout our discussion, we then pivoted to meticulously analyze the Hackathon's AI Impact, uncovering the sheer breadth and depth of the groundbreaking projects that emerged from SIH 2024. We delved into various key AI themes, from machine learning applications in agriculture to sophisticated natural language processing solutions for governance, and even computer vision systems enhancing public safety. The ingenuity and practical applicability demonstrated by these teams were truly remarkable, showcasing how AI is not just theoretical but a powerful tool for tangible change across diverse sectors. It was a clear demonstration of how innovation is being fostered at the grassroots level. From our comprehensive conversation, it becomes undeniably clear that the future of AI in India is not just promising, but exceptionally bright and dynamic. The energy, creativity, and problem-solving prowess witnessed at SIH 2024 are a powerful testament to our nation's burgeoning talent pool and its commitment to technological advancement. These young innovators are not merely participating in an event; they are actively shaping the technological landscape, laying robust foundations for an AI-powered India that is more intelligent, sustainable, and globally competitive. The potential for India to emerge as a global leader in AI development and deployment is immense, driven by such initiatives. Thank you for tuning in and discovering the exciting trajectory of AI with us today.",
+          "segment_index": 3,
+          "speaker_index": 0
+        }
+      ],
+      "speakers_in_segment": [
+        "Speaker1"
+      ],
+      "total_speaker_segments": 1
+    },
+    {
+      "type": "speaker_info",
+      "speaker_statistics": {
+        "total_speakers": 1,
+        "speakers": [
+          "Speaker1"
+        ],
+        "speaker_word_counts": {
+          "Speaker1": 1782
+        },
+        "speaker_segment_counts": {
+          "Speaker1": 8
+        },
+        "total_segments": 4
+      }
+    }
+  ],
+  "duration_minutes": 5,
+  "meta": {
+    "topic": "AI Innovation in Smart Indian hakathon 2024",
+    "description": "Smart India hackathon 2024",
+    "location": "India",
+    "num_speakers": 1,
+    "speaker_voices": [
+      "af_heart"
+    ],
+    "tone": "serious"
+  }
+}

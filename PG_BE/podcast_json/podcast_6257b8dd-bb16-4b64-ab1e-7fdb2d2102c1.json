@@ -1,0 +1,78 @@
+{
+  "segments": [
+    {
+      "type": "audio_info",
+      "combined_audio_file": "audio_output/podcast_Hi.wav",
+      "audio_statistics": {
+        "total_duration_seconds": 0,
+        "total_duration_minutes": 0.0,
+        "successful_segments": 0,
+        "failed_segments": 0,
+        "speaker_durations": {},
+        "total_segments": 0
+      },
+      "speaker_statistics": {
+        "total_speakers": 0,
+        "speakers": [],
+        "speaker_word_counts": {},
+        "speaker_segment_counts": {},
+        "total_segments": 0
+      },
+      "speaker_analysis": {
+        "voice_mapping": {
+          "Speaker1": "en_US-lessac-medium",
+          "Speaker2": "en_US-arctic-medium"
+        },
+        "speaker_profiles": {},
+        "total_speakers": 2,
+        "gender_distribution": {
+          "male": 0,
+          "female": 0
+        }
+      }
+    }
+  ],
+  "readable_script": "",
+  "duration_minutes": 15,
+  "meta": {
+    "topic": "Hi",
+    "description": "Hi",
+    "location": "Hi",
+    "num_speakers": 2,
+    "tone": "funny",
+    "duration_minutes": 15,
+    "speaker_voices": [
+      "en_US-lessac-medium",
+      "en_US-arctic-medium"
+    ],
+    "audio_generated": true,
+    "combined_audio_file": "audio_output/podcast_Hi.wav",
+    "audio_statistics": {
+      "total_duration_seconds": 0,
+      "total_duration_minutes": 0.0,
+      "successful_segments": 0,
+      "failed_segments": 0,
+      "speaker_durations": {},
+      "total_segments": 0
+    },
+    "speaker_statistics": {
+      "total_speakers": 0,
+      "speakers": [],
+      "speaker_word_counts": {},
+      "speaker_segment_counts": {},
+      "total_segments": 0
+    },
+    "speaker_analysis": {
+      "voice_mapping": {
+        "Speaker1": "en_US-lessac-medium",
+        "Speaker2": "en_US-arctic-medium"
+      },
+      "speaker_profiles": {},
+      "total_speakers": 2,
+      "gender_distribution": {
+        "male": 0,
+        "female": 0
+      }
+    }
+  }
+}
